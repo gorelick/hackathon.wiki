@@ -1,2 +1,2 @@
 Welcome to the hackathon wiki!
-This is the page for project 1.
+This is the page for project 2
